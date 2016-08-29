@@ -1,6 +1,6 @@
 This is incubator for <acronym title="PHP Template Attribute Language">PHPTAL</acronym> documentation and ideas. Don’t hesitate to share your code samples and tips, plugins, wrappers for 3rd party libraries/frameworks, etc.
 
-**You can edit all pages!** Just press `Edit this page` button top in navigation bar. To create new page, \[\[link\]\] to it first.
+**You can edit all pages!** Just press the <kbd>Edit</kbd> button top in navigation bar. To create new pagepress the <kbd>Create new Page</kbd> button.
 
 - [[QuickStart|quickstart]] tutorial
 - [[Integration with popular PHP frameworks|frameworks]]
